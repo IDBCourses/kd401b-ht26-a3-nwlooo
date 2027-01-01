@@ -22,4 +22,3 @@ readmodeButton.addEventListener("click", function() {
     readmodeButton.textContent = "Reading mode: on";
   }
 });
-

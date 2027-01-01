@@ -48,3 +48,22 @@ body {
 	top: 5px;
 	left: 5px;
 }
+
+.fish-cursor {
+    z-index: 100;
+    transform-origin: 40.7px 10.5px;
+    pointer-events: none;
+    mix-blend-mode: difference;
+    opacity: 0;
+    width: 41px;
+    margin: -10.5px 0 0 -40.7px;
+    position: fixed;
+    top: 0;
+    left: 0
+}
+
+.fish-cursor img {
+    width: 100%;
+    height: auto;
+    display: block
+}
