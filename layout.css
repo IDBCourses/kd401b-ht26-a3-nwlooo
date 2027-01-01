@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+
+.toggles {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  height: 56px;
+  width: fit-content;
+  margin-left: auto;
+  margin-bottom: -56px;
+  padding-right: 24px;
+}
+
+.cover {
+  position: relative;
+  z-index: 1;
+  height: 100vh;
+  margin-bottom: -100vh; /* lets the page sit underneath */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 22px) no-repeat,
+    url("images/scallop-mask.svg") left bottom / 52px 23px round no-repeat;
+}
+
+.paper {
+  background-image: url("images/paper.jpg");
+}
+
+.edge {
+  height: 34px;
+  background: url("images/scallop-light.svg") left bottom / 52px 23px round
+    no-repeat;
+}
+
+.page {
+  position: sticky;
+  top: 0;
+  display: flow-root;
+  min-height: 100vh;
+}
+
+.spacer {
+  height: 100vh;
+} /* how long the page stays still */
+
+.page.behind-hero {
+  opacity: 0;
+}
