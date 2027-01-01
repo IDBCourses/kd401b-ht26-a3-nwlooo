@@ -53,3 +53,7 @@ body {
 .spacer {
   height: 100vh;
 } /* how long the page stays still */
+
+.page.behind-hero {
+  opacity: 0;
+}
